@@ -1,4 +1,4 @@
-# AutoClip Dockerfile
+# BrandNewClip Dockerfile
 # 多阶段构建，优化镜像大小
 
 # 第一阶段：构建前端

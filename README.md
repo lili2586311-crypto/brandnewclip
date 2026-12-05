@@ -1,21 +1,23 @@
-<!-- mcp-name: io.github.zhouxiaoka/autoclip-mcp -->
+<!-- mcp-name: io.github.lili2586311-crypto/brandnewclip-mcp -->
 
 <div align="center">
 
-<img src="src-tauri/icons/128x128.png" alt="AutoClip" width="76" height="76">
+<img src="src-tauri/icons/128x128.png" alt="BrandNewClip" width="76" height="76">
 
-# AutoClip
+# BrandNewClip
 
 ### Turn any video, link, or live stream into ready-to-post clips.
+
+> BrandNewClip is a renamed fork of [AutoClip](https://github.com/zhouxiaoka/autoclip) by zhouxiaoka. The original MIT license and copyright notice are preserved in [LICENSE](LICENSE).
 
 **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall.
 
 <br>
 
 <p>
-  <a href="https://github.com/zhouxiaoka/autoclip/releases/latest"><img src="https://img.shields.io/github/v/release/zhouxiaoka/autoclip?style=flat-square&color=4F46E5" alt="GitHub release" height="20"></a>&nbsp;
-  <a href="https://github.com/zhouxiaoka/autoclip/stargazers"><img src="https://img.shields.io/github/stars/zhouxiaoka/autoclip?style=flat-square&color=FFD700&logo=github&logoColor=white&label=Stars" alt="GitHub stars" height="20"></a>&nbsp;
-  <a href="https://github.com/zhouxiaoka/autoclip/releases"><img src="https://img.shields.io/github/downloads/zhouxiaoka/autoclip/total?style=flat-square&color=10B981" alt="Downloads" height="20"></a>&nbsp;
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/releases/latest"><img src="https://img.shields.io/github/v/release/lili2586311-crypto/brandnewclip?style=flat-square&color=4F46E5" alt="GitHub release" height="20"></a>&nbsp;
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/stargazers"><img src="https://img.shields.io/github/stars/lili2586311-crypto/brandnewclip?style=flat-square&color=FFD700&logo=github&logoColor=white&label=Stars" alt="GitHub stars" height="20"></a>&nbsp;
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/releases"><img src="https://img.shields.io/github/downloads/lili2586311-crypto/brandnewclip/total?style=flat-square&color=10B981" alt="Downloads" height="20"></a>&nbsp;
   <img src="https://img.shields.io/badge/Languages-20-0EA5E9?style=flat-square" alt="20 Languages" height="20">&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT" height="20"></a>
 </p>
@@ -24,33 +26,32 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://autoclip.tv/en/"><img src="docs/images/download-button.svg" alt="Download AutoClip" width="248" height="55"></a>&nbsp;&nbsp;
-  <a href="https://trendshift.io/repositories/25801"><img src="https://trendshift.io/api/badge/repositories/25801" alt="AutoClip — GitHub Trending" width="250" height="55"></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/releases/latest"><img src="docs/images/download-button.svg" alt="Download BrandNewClip" width="248" height="55"></a>&nbsp;&nbsp;
 </p>
 <!-- hero-cta:end -->
 
 <br>
 
 <p>
-  <a href="https://autoclip.tv/en/"><strong>Website</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip"><strong>Website</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://docs.autoclip.tv"><strong>Docs</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/tree/main/docs"><strong>Docs</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://autoclip.tv/en/features/style-cloner/"><strong>AI Style Cloner (New)</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip"><strong>AI Style Cloner (New)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://autoclip.tv/en/templates/"><strong>Template Gallery (36)</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip"><strong>Template Gallery (36)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/zhouxiaoka/autoclip/releases/latest"><strong>Download</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/releases/latest"><strong>Download</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://autoclip.tv/en/features/game-streams/"><strong>Live Replays (v1.6)</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip"><strong>Live Replays (v1.6)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://autoclip.tv/en/cases/"><strong>Showcase</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip"><strong>Showcase</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#documentation"><strong>Docs</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose"><strong>Issues</strong></a>
+  <a href="https://github.com/lili2586311-crypto/brandnewclip/issues/new/choose"><strong>Issues</strong></a>
 </p>
 
 <p>
@@ -63,16 +64,16 @@
   ⭐ <em>Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful!</em>
 </p>
 
-<!-- top-sponsors:start -->
+<!-- fork-note:start -->
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:christine_zhouye@163.com?subject=AutoClip%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with AutoClip</strong></a><br>
-      <sub>Put your AI API or creator tool in front of AutoClip users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:christine_zhouye@163.com?subject=AutoClip%20Sponsor%20%2F%20Provider%20Partnership">christine_zhouye@163.com</a></sub>
+      <strong>BrandNewClip is a renamed fork of AutoClip by zhouxiaoka.</strong><br>
+      <sub>Original project: <a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a> · License: MIT · Original copyright notice preserved in <a href="LICENSE">LICENSE</a>.</sub>
     </td>
   </tr>
 </table>
-<!-- top-sponsors:end -->
+<!-- fork-note:end -->
 
 </div>
 
@@ -80,11 +81,11 @@
 
 ## Overview
 
-Drop in a link, local video, or **live stream replay** — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
+Drop in a link, local video, or **live stream replay** — BrandNewClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
 
 **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with **Ollama / LM Studio + Whisper / SenseVoice**.
 
-![AutoClip v1.6 Live Stream Replays Walkthrough](docs/images/v1.6/autoclip-v1.6-demo.gif)
+![BrandNewClip v1.6 Live Stream Replays Walkthrough](docs/images/v1.6/autoclip-v1.6-demo.gif)
 
 <p align="center"><em>Home → 6 Live Replay sources → OBS WebSocket setup → Twitch import → Finished clip with captions &amp; one-click publish.</em></p>
 
@@ -94,8 +95,8 @@ Drop in a link, local video, or **live stream replay** — AutoClip finds the be
 
 | Feature | Details |
 | :--- | :--- |
-| **✦ AI Style Cloner (`v1.6`)** | **Clone once, Clip forever** — drop any viral Short/Reel reference clip into the app to extract its typography, palette, motion, and 3D depth into a reusable `.zip` template pack in ~60s. Preview on your own footage, tweak brand colors/scale live, save your **Brand Kit**, and share `.zip` packs in one click. **[Explore AI Style Cloner →](https://autoclip.tv/en/features/style-cloner/)** |
-| **36-Template Studio & GSAP Motion** | 5 built-in + **31 hot-updatable viral templates** (including **14 Brand-Variable flagships**, **5 local ONNX 3-layer 3D depth templates** where giant typography passes behind the speaker at 119 FPS on CPU, and **2 GSAP motion flagships** `kinetic_slam_pro` & `cinema_card_motion`). Browse the live **[Template Gallery](https://autoclip.tv/en/templates/)**. |
+| **✦ AI Style Cloner (`v1.6`)** | **Clone once, Clip forever** — drop any viral Short/Reel reference clip into the app to extract its typography, palette, motion, and 3D depth into a reusable `.zip` template pack in ~60s. Preview on your own footage, tweak brand colors/scale live, save your **Brand Kit**, and share `.zip` packs in one click. **[Explore AI Style Cloner →](https://github.com/lili2586311-crypto/brandnewclip)** |
+| **36-Template Studio & GSAP Motion** | 5 built-in + **31 hot-updatable viral templates** (including **14 Brand-Variable flagships**, **5 local ONNX 3-layer 3D depth templates** where giant typography passes behind the speaker at 119 FPS on CPU, and **2 GSAP motion flagships** `kinetic_slam_pro` & `cinema_card_motion`). Browse the live **[Template Gallery](https://github.com/lili2586311-crypto/brandnewclip)**. |
 | **6 Live Replay Sources** | Dedicated **Live Replay** tab supporting **OBS Studio, Twitch, YouTube, Kick, Discord, and local recordings**. |
 | **OBS Auto-Capture** | Connect OBS WebSocket (`4455`), trim losslessly (`-c copy`), and auto-queue clips right after you end stream. |
 | **Game Highlights** | Generalized highlight detection supporting **8s+** standalone plays with tighter vision/OCR budgets. |
@@ -104,16 +105,16 @@ Drop in a link, local video, or **live stream replay** — AutoClip finds the be
 
 ### ✦ AI Style Cloner & Brand-Variable Studio
 
-> **Clone once, Clip forever.** Turn any viral Short or Reel you love into your own reusable local template — then apply your brand color and typography across every future clip automatically. **[See live showcase & Golden Cases →](https://autoclip.tv/en/features/style-cloner/)**
+> **Clone once, Clip forever.** Turn any viral Short or Reel you love into your own reusable local template — then apply your brand color and typography across every future clip automatically. **[See live showcase & Golden Cases →](https://github.com/lili2586311-crypto/brandnewclip)**
 
 <table width="100%">
 <tr>
 <td align="center" valign="top" width="52%">
-<img src="docs/images/v1.6/style-cloner-bar.png" alt="AutoClip Style Picker with Brand Variables, Clone Style, and Zip Import"><br>
+<img src="docs/images/v1.6/style-cloner-bar.png" alt="BrandNewClip Style Picker with Brand Variables, Clone Style, and Zip Import"><br>
 <em>36 Templates · Live Brand Color / Scale / 3D Depth · One-click ✦ Clone Style &amp; .zip Import</em>
 </td>
 <td align="center" valign="top" width="48%">
-<img src="docs/images/v1.6/style-cloner-modal.png" alt="AutoClip AI Style Cloner Modal"><br>
+<img src="docs/images/v1.6/style-cloner-modal.png" alt="BrandNewClip AI Style Cloner Modal"><br>
 <em>Drop any reference clip → Preview on your own footage → Save &amp; share as .zip</em>
 </td>
 </tr>
@@ -157,7 +158,7 @@ Drop in a link, local video, or **live stream replay** — AutoClip finds the be
 
 ## Examples
 
-Click any thumbnail or **▶ Play** to watch full clips rendered by AutoClip. Language labels indicate burned-in subtitle language.
+Click any thumbnail or **▶ Play** to watch full clips rendered by BrandNewClip. Language labels indicate burned-in subtitle language.
 
 ### Vertical · Interview &amp; Podcast
 
@@ -283,7 +284,7 @@ Podcast · TikTok · EN<br>
 
 </details>
 
-Browse 16+ clips, covers, and post copy in the **[Showcase →](https://autoclip.tv/en/cases/)**, or [share your own clips](https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell). Source copyrights remain with their original creators.
+Browse 16+ clips, covers, and post copy in the **[Showcase →](https://github.com/lili2586311-crypto/brandnewclip)**, or [share your own clips](https://github.com/lili2586311-crypto/brandnewclip/discussions/new?category=show-and-tell). Source copyrights remain with their original creators.
 
 ---
 
@@ -293,35 +294,35 @@ Browse 16+ clips, covers, and post copy in the **[Showcase →](https://autoclip
 
 | Use case | Recommended setup | Requirements |
 | :--- | :--- | :--- |
-| **Desktop app (easiest)** | Download `.dmg` / `-setup.exe` from [Releases](https://github.com/zhouxiaoka/autoclip/releases/latest) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
-| **AI agents / CLI / MCP** | `uvx autoclip-mcp` or `npx skills add zhouxiaoka/autoclip` | Python 3.10+ (3.11 recommended) &amp; FFmpeg |
+| **Desktop app (easiest)** | Download `.dmg` / `-setup.exe` from [Releases](https://github.com/lili2586311-crypto/brandnewclip/releases/latest) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
+| **AI agents / CLI / MCP** | `uvx brandnewclip-mcp` or `npx skills add lili2586311-crypto/brandnewclip` | Python 3.10+ (3.11 recommended) &amp; FFmpeg |
 | **Self-hosted / Linux / Intel Mac** | `docker compose up -d --build` | Docker &amp; Compose v2 |
 
 ### 1. Desktop App
 
-1. Download the latest installer from **[GitHub Releases](https://github.com/zhouxiaoka/autoclip/releases/latest)** (`aarch64.dmg` for Apple Silicon macOS, `x64-setup.exe` for Windows). Portable Python and FFmpeg are bundled.
+1. Download the latest installer from **[GitHub Releases](https://github.com/lili2586311-crypto/brandnewclip/releases/latest)** (`aarch64.dmg` for Apple Silicon macOS, `x64-setup.exe` for Windows). Portable Python and FFmpeg are bundled.
 2. Open **Settings**, pick a cloud provider (or start Ollama / LM Studio), test the connection, and save — or click **Try the built-in example** with no API key.
 3. Paste a video link, drop a file, or switch to **Live Replay** to connect OBS or import a stream recording. Pick your platforms and click **Generate**.
 
-> **New to AutoClip?** Follow the **[2-Minute Desktop Quickstart (with UI GIFs) →](docs/QUICKSTART.en.md)** — step-by-step setup with zero paid configuration needed.
+> **New to BrandNewClip?** Follow the **[2-Minute Desktop Quickstart (with UI GIFs) →](docs/QUICKSTART.en.md)** — step-by-step setup with zero paid configuration needed.
 
-> Installers are built publicly on GitHub Actions (`Desktop Build`) with `build-provenance.json` SHA-256 verification. First launch on an unsigned build: on **macOS** run `xattr -dr com.apple.quarantine "/Applications/AutoClip Desktop.app"` (or *System Settings → Privacy &amp; Security → Open Anyway*); on **Windows** click **More info → Run anyway** on SmartScreen. See **[Code Signing &amp; Verification Policy](CODE_SIGNING.md)** (notarization tracked in [#119](https://github.com/zhouxiaoka/autoclip/issues/119)).
+> Installers are built publicly on GitHub Actions (`Desktop Build`) with `build-provenance.json` SHA-256 verification. First launch on an unsigned build: on **macOS** run `xattr -dr com.apple.quarantine "/Applications/BrandNewClip Desktop.app"` (or *System Settings → Privacy &amp; Security → Open Anyway*); on **Windows** click **More info → Run anyway** on SmartScreen. See **[Code Signing &amp; Verification Policy](CODE_SIGNING.md)** (notarization tracked in [#119](https://github.com/lili2586311-crypto/brandnewclip/issues/119)).
 
 ### 2. CLI &amp; MCP (Claude Code, Cursor, Codex, OpenCode &amp; scripts)
 
-Let AI coding agents clip videos directly from your terminal (`claude mcp add autoclip -- uvx autoclip-mcp`). Full MCP setup guides: **[English](docs/MCP.en.md)** · [简体中文](docs/CLI_AND_MCP.md) · [日本語](docs/MCP.ja.md) · [한국어](docs/MCP.ko.md) · [Español](docs/MCP.es.md) · [Deutsch](docs/MCP.de.md).
+Let AI coding agents clip videos directly from your terminal (`claude mcp add brandnewclip -- uvx brandnewclip-mcp`). Full MCP setup guides: **[English](docs/MCP.en.md)** · [简体中文](docs/CLI_AND_MCP.md) · [日本語](docs/MCP.ja.md) · [한국어](docs/MCP.ko.md) · [Español](docs/MCP.es.md) · [Deutsch](docs/MCP.de.md).
 
 ```bash
-uvx autoclip-mcp
-pip install autoclip-mcp
-npx skills add zhouxiaoka/autoclip
+uvx brandnewclip-mcp
+pip install brandnewclip-mcp
+npx skills add lili2586311-crypto/brandnewclip
 
 autoclip --version
-autoclip produce talk.mp4 --srt talk.srt --platform tiktok --portrait-style podcast --json
+brandnewclip produce talk.mp4 --srt talk.srt --platform tiktok --portrait-style podcast --json
 autoclip outputs PROJECT_ID --export-kits
 ```
 
-An agent-agnostic [plugin marketplace](.agents/plugins/marketplace.json) registers the [`autoclip`](skills/autoclip/SKILL.md) and [`template-cloner`](skills/template-cloner/SKILL.md) skills plus an [`.mcp.json`](.mcp.json) that starts `uvx autoclip-mcp` and forwards `AUTOCLIP_API_KEY` from the environment (leave it unset if the desktop app already has a model key or when using the zero-key split workflow). Codex and Claude Code manifests live at the repository root. Codex: `codex plugin marketplace add zhouxiaoka/autoclip`, then `codex plugin add autoclip@autoclip` (first `uvx` startup can exceed the default 10s timeout; the bundled config sets `startup_timeout_sec` to 120). Claude Code: `/plugin marketplace add zhouxiaoka/autoclip`, then install the `autoclip` plugin.
+An agent-agnostic [plugin marketplace](.agents/plugins/marketplace.json) registers the [`autoclip`](skills/autoclip/SKILL.md) and [`template-cloner`](skills/template-cloner/SKILL.md) skills plus an [`.mcp.json`](.mcp.json) that starts `uvx brandnewclip-mcp` and forwards `AUTOCLIP_API_KEY` from the environment (leave it unset if the desktop app already has a model key or when using the zero-key split workflow). Codex and Claude Code manifests live at the repository root. Codex: `codex plugin marketplace add lili2586311-crypto/brandnewclip`, then `codex plugin add autoclip@autoclip` (first `uvx` startup can exceed the default 10s timeout; the bundled config sets `startup_timeout_sec` to 120). Claude Code: `/plugin marketplace add lili2586311-crypto/brandnewclip`, then install the `autoclip` plugin.
 
 <details>
 <summary>Offline wheel, source install &amp; MCPB packaging</summary>
@@ -346,7 +347,7 @@ To build a local MCPB bundle without publishing, run `python scripts/pack_mcpb.p
 ### 3. Docker / Web
 
 ```bash
-git clone https://github.com/zhouxiaoka/autoclip.git
+git clone https://github.com/lili2586311-crypto/brandnewclip.git
 cd autoclip
 cp env.example .env
 mkdir -p data logs uploads
@@ -377,16 +378,16 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
       <a href="https://go.apimart.ai/tw-autoclip"><strong>APIMart</strong></a>
     </td>
     <td>
-      Thanks to <strong>APIMart</strong> for sponsoring AutoClip! <strong>APIMart</strong> is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from <strong>$0.006/image</strong> (<strong>160+</strong> images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-autoclip">sign up here</a>.
+      Thanks to <strong>APIMart</strong> for sponsoring BrandNewClip! <strong>APIMart</strong> is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from <strong>$0.006/image</strong> (<strong>160+</strong> images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-autoclip">sign up here</a>.
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=AutoClip"><img src="docs/sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=AutoClip"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=BrandNewClip"><img src="docs/sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=BrandNewClip"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Thanks to <strong>SSY Cloud (胜算云)</strong> for sponsoring AutoClip! <strong>SSY Cloud</strong> is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in AutoClip. Sign up via this <a href="https://www.shengsuanyun.com/?from=AutoClip">AutoClip referral link</a> to receive <strong>¥5 free credit</strong>.
+      Thanks to <strong>SSY Cloud (胜算云)</strong> for sponsoring BrandNewClip! <strong>SSY Cloud</strong> is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in BrandNewClip. Sign up via this <a href="https://www.shengsuanyun.com/?from=BrandNewClip">BrandNewClip referral link</a> to receive <strong>¥5 free credit</strong>.
     </td>
   </tr>
 </table>
@@ -403,9 +404,9 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
 ## FAQ
 
 <details>
-<summary>Is AutoClip free? Do I need an API key?</summary>
+<summary>Is BrandNewClip free? Do I need an API key?</summary>
 
-Yes — AutoClip is free and MIT-licensed. Cloud analysis, transcription, and AI covers use your own API keys at provider rates (local cover layout is free by default). Ollama and LM Studio require no cloud key. Direct publishing uses your own Bilibili or [Upload-Post](https://www.upload-post.com) account.
+Yes — BrandNewClip is free and MIT-licensed. Cloud analysis, transcription, and AI covers use your own API keys at provider rates (local cover layout is free by default). Ollama and LM Studio require no cloud key. Direct publishing uses your own Bilibili or [Upload-Post](https://www.upload-post.com) account.
 
 </details>
 
@@ -426,11 +427,11 @@ Podcasts, interviews, talks, courses, and gaming live stream replays (OBS / Twit
 <details>
 <summary>Why weren't any clips generated?</summary>
 
-Check the failed stage: subtitles/transcription, model connection, FFmpeg, disk space, or platform length limits (YouTube long-form requires ≥180s; use Shorts, TikTok, or Bilibili for shorter clips). If it still fails, open an issue with `autoclip --version`, OS, model, and redacted logs, or check [Known Issues (#96)](https://github.com/zhouxiaoka/autoclip/issues/96).
+Check the failed stage: subtitles/transcription, model connection, FFmpeg, disk space, or platform length limits (YouTube long-form requires ≥180s; use Shorts, TikTok, or Bilibili for shorter clips). If it still fails, open an issue with `brandnewclip --version`, OS, model, and redacted logs, or check [Known Issues (#96)](https://github.com/lili2586311-crypto/brandnewclip/issues/96).
 
 </details>
 
-[Troubleshooting](docs/FAQ.en.md) · [Known Issues](https://github.com/zhouxiaoka/autoclip/issues/96)
+[Troubleshooting](docs/FAQ.en.md) · [Known Issues](https://github.com/lili2586311-crypto/brandnewclip/issues/96)
 
 ---
 
@@ -445,18 +446,18 @@ Check the failed stage: subtitles/transcription, model connection, FFmpeg, disk 
 | Models &amp; troubleshooting | [Multi-LLM Setup](docs/MULTI_LLM_PROVIDER_GUIDE.md) (ZH) · [FAQ](docs/FAQ.en.md) |
 | Releases &amp; privacy | [Changelog](CHANGELOG.md) · [Code Signing](CODE_SIGNING.md) · [Roadmap](docs/ROADMAP.md) (ZH) · [Community Board](docs/COMMUNITY_BOARD.md) (ZH) · [Privacy](docs/PRIVACY.en.md) |
 | Research | [Pick the Moment, Not the Effect](docs/research/2026-10-what-drives-views/article-en.md) · [中文](docs/research/2026-10-what-drives-views/article-zh.md) |
-| Contributing &amp; i18n | [Contributing](CONTRIBUTING.md) (ZH) · [Translating AutoClip](TRANSLATING.md) · [Translation Guide](docs/i18n.md) (ZH) |
+| Contributing &amp; i18n | [Contributing](CONTRIBUTING.md) (ZH) · [Translating BrandNewClip](TRANSLATING.md) · [Translation Guide](docs/i18n.md) (ZH) |
 
 ## Contribute
 
-PRs, bug reports, sample clips, and translations are welcome. If AutoClip saves you time, a ⭐ star helps!
+PRs, bug reports, sample clips, and translations are welcome. If BrandNewClip saves you time, a ⭐ star helps!
 
-- **Community:** [GitHub Discussions](https://github.com/zhouxiaoka/autoclip/discussions) · [First-Clip Q&amp;A](https://github.com/zhouxiaoka/autoclip/discussions/128) · [Feature Ideas](https://github.com/zhouxiaoka/autoclip/discussions/129)
-- **Bug reports:** use the [issue template](https://github.com/zhouxiaoka/autoclip/issues/new/choose) with OS, version, model, repro steps, and redacted logs
+- **Community:** [GitHub Discussions](https://github.com/lili2586311-crypto/brandnewclip/discussions) · [First-Clip Q&amp;A](https://github.com/lili2586311-crypto/brandnewclip/discussions/128) · [Feature Ideas](https://github.com/lili2586311-crypto/brandnewclip/discussions/129)
+- **Bug reports:** use the [issue template](https://github.com/lili2586311-crypto/brandnewclip/issues/new/choose) with OS, version, model, repro steps, and redacted logs
 - **Partnerships:** [christine_zhouye@163.com](mailto:christine_zhouye@163.com)
 
-AutoClip is maintained solo — please expect async replies (no live or 1-on-1 setup support).
+BrandNewClip is maintained solo — please expect async replies (no live or 1-on-1 setup support).
 
-![Star History](https://api.star-history.com/svg?repos=zhouxiaoka/autoclip&type=Date)
+![Star History](https://api.star-history.com/svg?repos=lili2586311-crypto/brandnewclip&type=Date)
 
 Built with FastAPI, React, Tauri, FFmpeg, yt-dlp, Whisper, and FunASR. [MIT License](LICENSE).

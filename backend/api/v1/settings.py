@@ -370,7 +370,7 @@ def test_connection_assignment(body: ConnectionTestRequest):
 
 class BasicSettings(BaseModel):
     """基础设置"""
-    app_name: str = Field(default="AutoClip Desktop", description="应用名称")
+    app_name: str = Field(default="BrandNewClip Desktop", description="应用名称")
     app_version: str = Field(default=__version__, description="应用版本")
     debug_mode: bool = Field(default=False, description="调试模式")
     auto_start: bool = Field(default=True, description="自动启动")

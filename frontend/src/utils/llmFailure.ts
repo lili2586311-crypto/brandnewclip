@@ -6,7 +6,7 @@ export const LLM_AUTH_INVALID = 'llm_auth_invalid'
 
 /** the lock-timeout notice is an i18n key in all 8 locales (backend file_lock.LOCK_TIMEOUT_MESSAGE).*/
 export const STORE_LOCK_TIMEOUT = 'store_lock_timeout'
-export const STORE_LOCK_TIMEOUT_TEXT = '本机项目数据正被另一个 AutoClip 进程占用，请稍后重试；原素材已保留'
+export const STORE_LOCK_TIMEOUT_TEXT = '本机项目数据正被另一个 BrandNewClip 进程占用，请稍后重试；原素材已保留'
 
 /** Download/ingest ``connection`` copy. The catalog ``connection`` sentence is the model-service one. */
 export const INGEST_CONNECTION_REASON = '下载视频时网络超时或中断。请检查网络后重试，或换一个视频链接。'

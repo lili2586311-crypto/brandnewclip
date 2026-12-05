@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "AutoClip Desktop",
+  "productName": "BrandNewClip Desktop",
   "version": "1.6.8",
-  "identifier": "com.autoclip.desktop",
+  "identifier": "com.brandnewclip.desktop",
   "build": {
     "beforeDevCommand": "cd ../frontend && npm run dev",
     "devUrl": "http://localhost:3000",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "AutoClip Desktop",
+        "title": "BrandNewClip Desktop",
         "width": 1200,
         "height": 800,
         "minWidth": 800,
@@ -42,7 +42,7 @@
     ],
     "category": "DeveloperTool",
     "shortDescription": "AI视频切片工具桌面版",
-    "longDescription": "AutoClip是一款基于AI的智能视频切片工具，支持自动识别精彩片段并生成合集。",
+    "longDescription": "BrandNewClip是一款基于AI的智能视频切片工具，支持自动识别精彩片段并生成合集。",
     "copyright": "© 2024 AutoClip Team",
     "createUpdaterArtifacts": false,
     "resources": [],
@@ -86,6 +86,7 @@
     "deep-link": {
       "desktop": {
         "schemes": [
+          "brandnewclip",
           "autoclip"
         ]
       }
@@ -93,7 +94,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDlENzFDRkQ0OTZDRTMzRDIKUldUU004NlcxTTl4bldZcjJsNFhjMk9TTjFNWnhPc2s5c3lOQTVTcExpUkJDTUhrcmpwc2dadlIK",
       "endpoints": [
-        "https://github.com/zhouxiaoka/autoclip/releases/latest/download/latest.json"
+        "https://github.com/lili2586311-crypto/brandnewclip/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"

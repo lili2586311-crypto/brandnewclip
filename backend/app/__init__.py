@@ -1,3 +1,3 @@
 """
-AutoClip FastAPI Application Package
+BrandNewClip FastAPI Application Package
 """ 
